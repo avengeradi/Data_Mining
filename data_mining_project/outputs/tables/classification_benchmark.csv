@@ -1,0 +1,5 @@
+Model,CV_Acc,CV_F1,CV_AUC,Holdout_Acc,Holdout_Prec,Holdout_Rec,Holdout_F1,Holdout_AUC
+Logistic Regression,0.947,0.908,0.988,0.926,1.0,0.733,0.846,0.945
+Decision Tree (d=4),0.918,0.864,0.936,0.796,0.591,0.867,0.703,0.826
+Random Forest,0.957,0.926,0.984,0.833,0.667,0.8,0.727,0.925
+Gradient Boosting,0.947,0.908,0.973,0.796,0.625,0.667,0.645,0.875

@@ -1,0 +1,5 @@
+regime,COVID-19_pos,Influenza_pos,RSV_pos,COVID-19_tests,Influenza_tests,RSV_tests,total_all_tests,Weeks
+R1: Peak Flu-RSV Surge,0.0138,0.169,0.0455,1827.3571,1651.8571,1213.4286,4692.6429,14
+R2: Summer COVID-19 Wave,0.096,0.0151,0.0037,1446.0,540.2,405.6,2391.8,15
+R3: Shoulder-Season Transition,0.0174,0.0661,0.0196,1328.5417,1107.5417,842.5417,3278.625,24
+R4: Low-Demand Baseline,0.0432,0.0403,0.0033,742.1053,679.7895,478.9474,1900.8421,19

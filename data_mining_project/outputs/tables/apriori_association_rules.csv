@@ -1,0 +1,228 @@
+Antecedent (LHS),Consequent (RHS),Support,Confidence,Lift,lhs_len,rhs_len
+RSV:Elevated,Season=Winter,0.153,1.0,6.0,1,1
+RSV:Elevated,"Season=Winter, Volume=High",0.153,1.0,6.0,1,2
+"RSV:Elevated, Volume=High",Season=Winter,0.153,1.0,6.0,2,1
+RSV:Elevated,"Influenza:Elevated, Season=Winter",0.153,1.0,6.0,1,2
+"Influenza:Elevated, RSV:Elevated",Season=Winter,0.153,1.0,6.0,2,1
+RSV:Elevated,"COVID-19:Low/VLow, Season=Winter",0.153,1.0,6.0,1,2
+"COVID-19:Low/VLow, RSV:Elevated",Season=Winter,0.153,1.0,6.0,2,1
+RSV:Elevated,"COVID-19:Low/VLow, Influenza:Elevated, Season=Winter",0.153,1.0,6.0,1,3
+"Influenza:Elevated, RSV:Elevated","COVID-19:Low/VLow, Season=Winter",0.153,1.0,6.0,2,2
+"COVID-19:Low/VLow, RSV:Elevated","Influenza:Elevated, Season=Winter",0.153,1.0,6.0,2,2
+"COVID-19:Low/VLow, Influenza:Elevated, RSV:Elevated",Season=Winter,0.153,1.0,6.0,3,1
+RSV:Elevated,"Influenza:Elevated, Season=Winter, Volume=High",0.153,1.0,6.0,1,3
+"RSV:Elevated, Volume=High","Influenza:Elevated, Season=Winter",0.153,1.0,6.0,2,2
+"Influenza:Elevated, RSV:Elevated","Season=Winter, Volume=High",0.153,1.0,6.0,2,2
+"Influenza:Elevated, RSV:Elevated, Volume=High",Season=Winter,0.153,1.0,6.0,3,1
+RSV:Elevated,"COVID-19:Low/VLow, Season=Winter, Volume=High",0.153,1.0,6.0,1,3
+"RSV:Elevated, Volume=High","COVID-19:Low/VLow, Season=Winter",0.153,1.0,6.0,2,2
+"COVID-19:Low/VLow, RSV:Elevated","Season=Winter, Volume=High",0.153,1.0,6.0,2,2
+"COVID-19:Low/VLow, RSV:Elevated, Volume=High",Season=Winter,0.153,1.0,6.0,3,1
+RSV:Elevated,"COVID-19:Low/VLow, Influenza:Elevated, Season=Winter, Volume=High",0.153,1.0,6.0,1,4
+"Influenza:Elevated, RSV:Elevated","COVID-19:Low/VLow, Season=Winter, Volume=High",0.153,1.0,6.0,2,3
+"RSV:Elevated, Volume=High","COVID-19:Low/VLow, Influenza:Elevated, Season=Winter",0.153,1.0,6.0,2,3
+"COVID-19:Low/VLow, RSV:Elevated","Influenza:Elevated, Season=Winter, Volume=High",0.153,1.0,6.0,2,3
+"Influenza:Elevated, RSV:Elevated, Volume=High","COVID-19:Low/VLow, Season=Winter",0.153,1.0,6.0,3,2
+"COVID-19:Low/VLow, Influenza:Elevated, RSV:Elevated","Season=Winter, Volume=High",0.153,1.0,6.0,3,2
+"COVID-19:Low/VLow, RSV:Elevated, Volume=High","Influenza:Elevated, Season=Winter",0.153,1.0,6.0,3,2
+"COVID-19:Low/VLow, Influenza:Elevated, RSV:Elevated, Volume=High",Season=Winter,0.153,1.0,6.0,4,1
+Season=Winter,RSV:Elevated,0.153,0.917,6.0,1,1
+Season=Winter,"RSV:Elevated, Volume=High",0.153,0.917,6.0,1,2
+"Season=Winter, Volume=High",RSV:Elevated,0.153,0.917,6.0,2,1
+Season=Winter,"Influenza:Elevated, RSV:Elevated",0.153,0.917,6.0,1,2
+"Influenza:Elevated, Season=Winter",RSV:Elevated,0.153,0.917,6.0,2,1
+Season=Winter,"COVID-19:Low/VLow, RSV:Elevated",0.153,0.917,6.0,1,2
+"COVID-19:Low/VLow, Season=Winter",RSV:Elevated,0.153,0.917,6.0,2,1
+Season=Winter,"COVID-19:Low/VLow, Influenza:Elevated, RSV:Elevated",0.153,0.917,6.0,1,3
+"Influenza:Elevated, Season=Winter","COVID-19:Low/VLow, RSV:Elevated",0.153,0.917,6.0,2,2
+"COVID-19:Low/VLow, Season=Winter","Influenza:Elevated, RSV:Elevated",0.153,0.917,6.0,2,2
+"COVID-19:Low/VLow, Influenza:Elevated, Season=Winter",RSV:Elevated,0.153,0.917,6.0,3,1
+Season=Winter,"Influenza:Elevated, RSV:Elevated, Volume=High",0.153,0.917,6.0,1,3
+"Season=Winter, Volume=High","Influenza:Elevated, RSV:Elevated",0.153,0.917,6.0,2,2
+"Influenza:Elevated, Season=Winter","RSV:Elevated, Volume=High",0.153,0.917,6.0,2,2
+"Influenza:Elevated, Season=Winter, Volume=High",RSV:Elevated,0.153,0.917,6.0,3,1
+Season=Winter,"COVID-19:Low/VLow, RSV:Elevated, Volume=High",0.153,0.917,6.0,1,3
+"Season=Winter, Volume=High","COVID-19:Low/VLow, RSV:Elevated",0.153,0.917,6.0,2,2
+"COVID-19:Low/VLow, Season=Winter","RSV:Elevated, Volume=High",0.153,0.917,6.0,2,2
+"COVID-19:Low/VLow, Season=Winter, Volume=High",RSV:Elevated,0.153,0.917,6.0,3,1
+Season=Winter,"COVID-19:Low/VLow, Influenza:Elevated, RSV:Elevated, Volume=High",0.153,0.917,6.0,1,4
+"Influenza:Elevated, Season=Winter","COVID-19:Low/VLow, RSV:Elevated, Volume=High",0.153,0.917,6.0,2,3
+"Season=Winter, Volume=High","COVID-19:Low/VLow, Influenza:Elevated, RSV:Elevated",0.153,0.917,6.0,2,3
+"COVID-19:Low/VLow, Season=Winter","Influenza:Elevated, RSV:Elevated, Volume=High",0.153,0.917,6.0,2,3
+"Influenza:Elevated, Season=Winter, Volume=High","COVID-19:Low/VLow, RSV:Elevated",0.153,0.917,6.0,3,2
+"COVID-19:Low/VLow, Influenza:Elevated, Season=Winter","RSV:Elevated, Volume=High",0.153,0.917,6.0,3,2
+"COVID-19:Low/VLow, Season=Winter, Volume=High","Influenza:Elevated, RSV:Elevated",0.153,0.917,6.0,3,2
+"COVID-19:Low/VLow, Influenza:Elevated, Season=Winter, Volume=High",RSV:Elevated,0.153,0.917,6.0,4,1
+Season=Winter,"Influenza:Elevated, Volume=High",0.167,1.0,3.6,1,2
+RSV:Elevated,"Influenza:Elevated, Volume=High",0.153,1.0,3.6,1,2
+"RSV:Elevated, Season=Winter","Influenza:Elevated, Volume=High",0.153,1.0,3.6,2,2
+RSV:Elevated,"COVID-19:Low/VLow, Influenza:Elevated, Volume=High",0.153,1.0,3.6,1,3
+"COVID-19:Low/VLow, RSV:Elevated","Influenza:Elevated, Volume=High",0.153,1.0,3.6,2,2
+Season=Winter,"COVID-19:Low/VLow, Influenza:Elevated, Volume=High",0.167,1.0,3.6,1,3
+"COVID-19:Low/VLow, Season=Winter","Influenza:Elevated, Volume=High",0.167,1.0,3.6,2,2
+"RSV:Elevated, Season=Winter","COVID-19:Low/VLow, Influenza:Elevated, Volume=High",0.153,1.0,3.6,2,3
+"COVID-19:Low/VLow, RSV:Elevated, Season=Winter","Influenza:Elevated, Volume=High",0.153,1.0,3.6,3,2
+Season=Winter,"COVID-19:Low/VLow, Volume=High",0.167,1.0,3.13,1,2
+RSV:Elevated,"COVID-19:Low/VLow, Volume=High",0.153,1.0,3.13,1,2
+"RSV:Elevated, Season=Winter","COVID-19:Low/VLow, Volume=High",0.153,1.0,3.13,2,2
+"Influenza:Elevated, RSV:Elevated","COVID-19:Low/VLow, Volume=High",0.153,1.0,3.13,2,2
+"Influenza:Elevated, Season=Winter","COVID-19:Low/VLow, Volume=High",0.167,1.0,3.13,2,2
+"Influenza:Elevated, RSV:Elevated, Season=Winter","COVID-19:Low/VLow, Volume=High",0.153,1.0,3.13,3,2
+Season=Winter,Volume=High,0.167,1.0,3.0,1,1
+RSV:Elevated,Volume=High,0.153,1.0,3.0,1,1
+"COVID-19:Low/VLow, Season=Winter",Volume=High,0.167,1.0,3.0,2,1
+"Influenza:Elevated, Season=Winter",Volume=High,0.167,1.0,3.0,2,1
+"RSV:Elevated, Season=Winter",Volume=High,0.153,1.0,3.0,2,1
+"Influenza:Elevated, RSV:Elevated",Volume=High,0.153,1.0,3.0,2,1
+"COVID-19:Low/VLow, RSV:Elevated",Volume=High,0.153,1.0,3.0,2,1
+"Influenza:Elevated, RSV:Elevated, Season=Winter",Volume=High,0.153,1.0,3.0,3,1
+"COVID-19:Low/VLow, RSV:Elevated, Season=Winter",Volume=High,0.153,1.0,3.0,3,1
+"COVID-19:Low/VLow, Influenza:Elevated, RSV:Elevated",Volume=High,0.153,1.0,3.0,3,1
+"COVID-19:Low/VLow, Influenza:Elevated, Season=Winter",Volume=High,0.167,1.0,3.0,3,1
+"COVID-19:Low/VLow, Influenza:Elevated, RSV:Elevated, Season=Winter",Volume=High,0.153,1.0,3.0,4,1
+Season=Spring,"COVID-19:Low/VLow, Influenza:Elevated, RSV:Low/VLow",0.167,0.857,2.805,1,3
+Season=Spring,"Influenza:Elevated, RSV:Low/VLow",0.167,0.857,2.571,1,2
+"COVID-19:Low/VLow, Season=Spring","Influenza:Elevated, RSV:Low/VLow",0.167,0.857,2.571,2,2
+"Influenza:Low/VLow, Volume=Low",Season=Summer,0.25,0.818,2.561,2,1
+"Influenza:Low/VLow, Volume=Low","RSV:Low/VLow, Season=Summer",0.25,0.818,2.561,2,2
+"Influenza:Low/VLow, RSV:Low/VLow, Volume=Low",Season=Summer,0.25,0.818,2.561,3,1
+Season=Summer,"Influenza:Low/VLow, Volume=Low",0.25,0.783,2.561,1,2
+Season=Summer,"Influenza:Low/VLow, RSV:Low/VLow, Volume=Low",0.25,0.783,2.561,1,3
+"RSV:Low/VLow, Season=Summer","Influenza:Low/VLow, Volume=Low",0.25,0.783,2.561,2,2
+"COVID-19:Elevated, Influenza:Low/VLow",Season=Summer,0.167,0.8,2.504,2,1
+"COVID-19:Elevated, Influenza:Low/VLow","RSV:Low/VLow, Season=Summer",0.167,0.8,2.504,2,2
+"COVID-19:Elevated, Influenza:Low/VLow, RSV:Low/VLow",Season=Summer,0.167,0.8,2.504,3,1
+Season=Summer,Volume=Low,0.264,0.826,2.478,1,1
+Season=Summer,"RSV:Low/VLow, Volume=Low",0.264,0.826,2.478,1,2
+"RSV:Low/VLow, Season=Summer",Volume=Low,0.264,0.826,2.478,2,1
+Volume=Low,Season=Summer,0.264,0.792,2.478,1,1
+Volume=Low,"RSV:Low/VLow, Season=Summer",0.264,0.792,2.478,1,2
+"RSV:Low/VLow, Volume=Low",Season=Summer,0.264,0.792,2.478,2,1
+"Influenza:Low/VLow, Season=Summer",Volume=Low,0.25,0.818,2.455,2,1
+"Influenza:Low/VLow, Season=Summer","RSV:Low/VLow, Volume=Low",0.25,0.818,2.455,2,2
+"Influenza:Low/VLow, RSV:Low/VLow, Season=Summer",Volume=Low,0.25,0.818,2.455,3,1
+Volume=Low,"Influenza:Low/VLow, Season=Summer",0.25,0.75,2.455,1,2
+Volume=Low,"Influenza:Low/VLow, RSV:Low/VLow, Season=Summer",0.25,0.75,2.455,1,3
+"RSV:Low/VLow, Volume=Low","Influenza:Low/VLow, Season=Summer",0.25,0.75,2.455,2,2
+COVID-19:Elevated,Season=Summer,0.181,0.765,2.394,1,1
+COVID-19:Elevated,"RSV:Low/VLow, Season=Summer",0.181,0.765,2.394,1,2
+"COVID-19:Elevated, RSV:Low/VLow",Season=Summer,0.181,0.765,2.394,2,1
+COVID-19:Elevated,"Influenza:Low/VLow, Season=Summer",0.167,0.706,2.31,1,2
+COVID-19:Elevated,"Influenza:Low/VLow, RSV:Low/VLow, Season=Summer",0.167,0.706,2.31,1,3
+"COVID-19:Elevated, RSV:Low/VLow","Influenza:Low/VLow, Season=Summer",0.167,0.706,2.31,2,2
+RSV:Elevated,"COVID-19:Low/VLow, Influenza:Elevated",0.153,1.0,2.182,1,2
+Season=Winter,"COVID-19:Low/VLow, Influenza:Elevated",0.167,1.0,2.182,1,2
+"RSV:Elevated, Season=Winter","COVID-19:Low/VLow, Influenza:Elevated",0.153,1.0,2.182,2,2
+"RSV:Elevated, Volume=High","COVID-19:Low/VLow, Influenza:Elevated",0.153,1.0,2.182,2,2
+"Season=Winter, Volume=High","COVID-19:Low/VLow, Influenza:Elevated",0.167,1.0,2.182,2,2
+"RSV:Elevated, Season=Winter, Volume=High","COVID-19:Low/VLow, Influenza:Elevated",0.153,1.0,2.182,3,2
+COVID-19:Elevated,Volume=Low,0.167,0.706,2.118,1,1
+COVID-19:Elevated,"RSV:Low/VLow, Volume=Low",0.167,0.706,2.118,1,2
+"COVID-19:Elevated, RSV:Low/VLow",Volume=Low,0.167,0.706,2.118,2,1
+RSV:Elevated,Influenza:Elevated,0.153,1.0,2.057,1,1
+Season=Winter,Influenza:Elevated,0.167,1.0,2.057,1,1
+"COVID-19:Low/VLow, RSV:Elevated",Influenza:Elevated,0.153,1.0,2.057,2,1
+"Season=Winter, Volume=High",Influenza:Elevated,0.167,1.0,2.057,2,1
+"RSV:Elevated, Volume=High",Influenza:Elevated,0.153,1.0,2.057,2,1
+"RSV:Elevated, Season=Winter",Influenza:Elevated,0.153,1.0,2.057,2,1
+"COVID-19:Low/VLow, Season=Winter",Influenza:Elevated,0.167,1.0,2.057,2,1
+"COVID-19:Low/VLow, RSV:Elevated, Season=Winter",Influenza:Elevated,0.153,1.0,2.057,3,1
+"RSV:Elevated, Season=Winter, Volume=High",Influenza:Elevated,0.153,1.0,2.057,3,1
+"COVID-19:Low/VLow, RSV:Elevated, Volume=High",Influenza:Elevated,0.153,1.0,2.057,3,1
+"COVID-19:Low/VLow, Season=Winter, Volume=High",Influenza:Elevated,0.167,1.0,2.057,3,1
+"COVID-19:Low/VLow, RSV:Elevated, Season=Winter, Volume=High",Influenza:Elevated,0.153,1.0,2.057,4,1
+"COVID-19:Low/VLow, Volume=Low",Influenza:Low/VLow,0.167,1.0,1.946,2,1
+"COVID-19:Low/VLow, Volume=Low","Influenza:Low/VLow, RSV:Low/VLow",0.167,1.0,1.946,2,2
+"COVID-19:Low/VLow, RSV:Low/VLow, Volume=Low",Influenza:Low/VLow,0.167,1.0,1.946,3,1
+Season=Spring,"COVID-19:Low/VLow, Influenza:Elevated",0.167,0.857,1.87,1,2
+"RSV:Low/VLow, Season=Spring","COVID-19:Low/VLow, Influenza:Elevated",0.167,0.857,1.87,2,2
+Season=Summer,Influenza:Low/VLow,0.306,0.957,1.861,1,1
+Season=Summer,"Influenza:Low/VLow, RSV:Low/VLow",0.306,0.957,1.861,1,2
+"RSV:Low/VLow, Season=Summer",Influenza:Low/VLow,0.306,0.957,1.861,2,1
+"Season=Summer, Volume=Low",Influenza:Low/VLow,0.25,0.947,1.844,2,1
+"Season=Summer, Volume=Low","Influenza:Low/VLow, RSV:Low/VLow",0.25,0.947,1.844,2,2
+"RSV:Low/VLow, Season=Summer, Volume=Low",Influenza:Low/VLow,0.25,0.947,1.844,3,1
+Volume=High,"COVID-19:Low/VLow, Influenza:Elevated",0.278,0.833,1.818,1,2
+"COVID-19:Elevated, Season=Summer",Influenza:Low/VLow,0.167,0.923,1.796,2,1
+"COVID-19:Elevated, Season=Summer","Influenza:Low/VLow, RSV:Low/VLow",0.167,0.923,1.796,2,2
+"COVID-19:Elevated, RSV:Low/VLow, Season=Summer",Influenza:Low/VLow,0.167,0.923,1.796,3,1
+"COVID-19:Low/VLow, Volume=High",Influenza:Elevated,0.278,0.87,1.789,2,1
+Volume=Low,Influenza:Low/VLow,0.306,0.917,1.784,1,1
+Volume=Low,"Influenza:Low/VLow, RSV:Low/VLow",0.306,0.917,1.784,1,2
+"RSV:Low/VLow, Volume=Low",Influenza:Low/VLow,0.306,0.917,1.784,2,1
+Season=Spring,Influenza:Elevated,0.167,0.857,1.763,1,1
+"COVID-19:Low/VLow, Season=Spring",Influenza:Elevated,0.167,0.857,1.763,2,1
+"RSV:Low/VLow, Season=Spring",Influenza:Elevated,0.167,0.857,1.763,2,1
+"COVID-19:Low/VLow, RSV:Low/VLow, Season=Spring",Influenza:Elevated,0.167,0.857,1.763,3,1
+COVID-19:Elevated,Influenza:Low/VLow,0.208,0.882,1.717,1,1
+COVID-19:Elevated,"Influenza:Low/VLow, RSV:Low/VLow",0.208,0.882,1.717,1,2
+"COVID-19:Elevated, RSV:Low/VLow",Influenza:Low/VLow,0.208,0.882,1.717,2,1
+Volume=High,Influenza:Elevated,0.278,0.833,1.714,1,1
+Season=Spring,"COVID-19:Low/VLow, RSV:Low/VLow",0.194,1.0,1.636,1,2
+"Influenza:Elevated, Season=Spring","COVID-19:Low/VLow, RSV:Low/VLow",0.167,1.0,1.636,2,2
+"Influenza:Elevated, Volume=Med","COVID-19:Low/VLow, RSV:Low/VLow",0.181,1.0,1.636,2,2
+"Season=Fall, Volume=Med","COVID-19:Low/VLow, RSV:Low/VLow",0.153,0.917,1.5,2,2
+Volume=Med,"COVID-19:Low/VLow, RSV:Low/VLow",0.278,0.833,1.364,1,2
+Season=Fall,"COVID-19:Low/VLow, RSV:Low/VLow",0.264,0.826,1.352,1,2
+Season=Winter,COVID-19:Low/VLow,0.167,1.0,1.309,1,1
+RSV:Elevated,COVID-19:Low/VLow,0.153,1.0,1.309,1,1
+Season=Spring,COVID-19:Low/VLow,0.194,1.0,1.309,1,1
+"Season=Winter, Volume=High",COVID-19:Low/VLow,0.167,1.0,1.309,2,1
+"RSV:Low/VLow, Season=Spring",COVID-19:Low/VLow,0.194,1.0,1.309,2,1
+"Influenza:Elevated, RSV:Elevated",COVID-19:Low/VLow,0.153,1.0,1.309,2,1
+"Influenza:Elevated, Volume=Med",COVID-19:Low/VLow,0.181,1.0,1.309,2,1
+"Influenza:Elevated, Season=Spring",COVID-19:Low/VLow,0.167,1.0,1.309,2,1
+"Influenza:Elevated, Season=Winter",COVID-19:Low/VLow,0.167,1.0,1.309,2,1
+"RSV:Elevated, Volume=High",COVID-19:Low/VLow,0.153,1.0,1.309,2,1
+"Influenza:Elevated, Volume=High",COVID-19:Low/VLow,0.278,1.0,1.309,2,1
+"RSV:Elevated, Season=Winter",COVID-19:Low/VLow,0.153,1.0,1.309,2,1
+"Influenza:Elevated, RSV:Low/VLow, Season=Spring",COVID-19:Low/VLow,0.167,1.0,1.309,3,1
+"Influenza:Elevated, RSV:Elevated, Season=Winter",COVID-19:Low/VLow,0.153,1.0,1.309,3,1
+"RSV:Elevated, Season=Winter, Volume=High",COVID-19:Low/VLow,0.153,1.0,1.309,3,1
+"Influenza:Elevated, RSV:Elevated, Volume=High",COVID-19:Low/VLow,0.153,1.0,1.309,3,1
+"Influenza:Elevated, RSV:Low/VLow, Volume=Med",COVID-19:Low/VLow,0.181,1.0,1.309,3,1
+"Influenza:Elevated, Season=Winter, Volume=High",COVID-19:Low/VLow,0.167,1.0,1.309,3,1
+"Influenza:Elevated, RSV:Elevated, Season=Winter, Volume=High",COVID-19:Low/VLow,0.153,1.0,1.309,4,1
+Volume=High,COVID-19:Low/VLow,0.319,0.958,1.255,1,1
+Influenza:Elevated,COVID-19:Low/VLow,0.458,0.943,1.234,1,1
+"RSV:Low/VLow, Volume=High",COVID-19:Low/VLow,0.167,0.923,1.208,2,1
+"Influenza:Elevated, RSV:Low/VLow",COVID-19:Low/VLow,0.306,0.917,1.2,2,1
+"Season=Fall, Volume=Med",COVID-19:Low/VLow,0.153,0.917,1.2,2,1
+"RSV:Low/VLow, Season=Fall, Volume=Med",COVID-19:Low/VLow,0.153,0.917,1.2,3,1
+Influenza:Low/VLow,RSV:Low/VLow,0.514,1.0,1.18,1,1
+Season=Summer,RSV:Low/VLow,0.319,1.0,1.18,1,1
+Volume=Low,RSV:Low/VLow,0.333,1.0,1.18,1,1
+COVID-19:Elevated,RSV:Low/VLow,0.236,1.0,1.18,1,1
+Volume=Med,RSV:Low/VLow,0.333,1.0,1.18,1,1
+Season=Fall,RSV:Low/VLow,0.319,1.0,1.18,1,1
+Season=Spring,RSV:Low/VLow,0.194,1.0,1.18,1,1
+"Influenza:Low/VLow, Volume=Low",RSV:Low/VLow,0.306,1.0,1.18,2,1
+"COVID-19:Low/VLow, Influenza:Low/VLow",RSV:Low/VLow,0.306,1.0,1.18,2,1
+"COVID-19:Low/VLow, Season=Spring",RSV:Low/VLow,0.194,1.0,1.18,2,1
+"COVID-19:Elevated, Influenza:Low/VLow",RSV:Low/VLow,0.208,1.0,1.18,2,1
+"Influenza:Low/VLow, Season=Summer",RSV:Low/VLow,0.306,1.0,1.18,2,1
+"COVID-19:Elevated, Season=Summer",RSV:Low/VLow,0.181,1.0,1.18,2,1
+"Influenza:Low/VLow, Volume=Med",RSV:Low/VLow,0.153,1.0,1.18,2,1
+"Influenza:Elevated, Volume=Med",RSV:Low/VLow,0.181,1.0,1.18,2,1
+"Influenza:Low/VLow, Season=Fall",RSV:Low/VLow,0.181,1.0,1.18,2,1
+"COVID-19:Low/VLow, Volume=Med",RSV:Low/VLow,0.278,1.0,1.18,2,1
+"Season=Fall, Volume=Med",RSV:Low/VLow,0.167,1.0,1.18,2,1
+"COVID-19:Low/VLow, Volume=Low",RSV:Low/VLow,0.167,1.0,1.18,2,1
+"Influenza:Elevated, Season=Spring",RSV:Low/VLow,0.167,1.0,1.18,2,1
+"COVID-19:Low/VLow, Season=Fall",RSV:Low/VLow,0.264,1.0,1.18,2,1
+"Season=Summer, Volume=Low",RSV:Low/VLow,0.264,1.0,1.18,2,1
+"COVID-19:Elevated, Volume=Low",RSV:Low/VLow,0.167,1.0,1.18,2,1
+"COVID-19:Low/VLow, Influenza:Elevated, Season=Spring",RSV:Low/VLow,0.167,1.0,1.18,3,1
+"COVID-19:Low/VLow, Influenza:Low/VLow, Volume=Low",RSV:Low/VLow,0.167,1.0,1.18,3,1
+"COVID-19:Low/VLow, Season=Fall, Volume=Med",RSV:Low/VLow,0.153,1.0,1.18,3,1
+"Influenza:Low/VLow, Season=Summer, Volume=Low",RSV:Low/VLow,0.25,1.0,1.18,3,1
+"COVID-19:Low/VLow, Influenza:Elevated, Volume=Med",RSV:Low/VLow,0.181,1.0,1.18,3,1
+"COVID-19:Elevated, Influenza:Low/VLow, Season=Summer",RSV:Low/VLow,0.167,1.0,1.18,3,1
+Volume=Med,COVID-19:Low/VLow,0.278,0.833,1.091,1,1
+"RSV:Low/VLow, Volume=Med",COVID-19:Low/VLow,0.278,0.833,1.091,2,1
+Season=Fall,COVID-19:Low/VLow,0.264,0.826,1.081,1,1
+"RSV:Low/VLow, Season=Fall",COVID-19:Low/VLow,0.264,0.826,1.081,2,1
+COVID-19:Low/VLow,RSV:Low/VLow,0.611,0.8,0.944,1,1
+RSV:Low/VLow,COVID-19:Low/VLow,0.611,0.721,0.944,1,1
+Influenza:Elevated,RSV:Low/VLow,0.333,0.686,0.809,1,1
+"COVID-19:Low/VLow, Influenza:Elevated",RSV:Low/VLow,0.306,0.667,0.787,2,1

@@ -1,0 +1,4 @@
+respiratory_virus,COVID-19,Influenza,RSV
+COVID-19,1.0,0.3701,0.2084
+Influenza,0.3701,1.0,0.7999
+RSV,0.2084,0.7999,1.0
