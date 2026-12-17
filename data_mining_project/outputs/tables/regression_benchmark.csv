@@ -1,5 +1,0 @@
-Model,MAE,RMSE,R2
-Naive Persistence (y_t),0.0092,0.0133,0.9534
-Residual Ridge (p_t + delta),0.0091,0.0135,0.9525
-Full-Feature Ridge (16 feats),0.0155,0.0204,0.8907
-Random Forest Regressor,0.0183,0.033,0.7149
